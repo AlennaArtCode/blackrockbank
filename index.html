@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlackRock Banco | Portal Financiero</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body-role" class="theme-portal">
+    
+    <!-- LANDING PAGE (Main Entry) -->
+    <div id="landing-view" class="landing-view">
+        <section class="hero-section fade-in">
+            <h1 class="hero-title">BLACKROCK BANCO <span class="beta-badge">BETA</span></h1>
+            <p style="font-size: 1.2rem; max-width: 700px; opacity: 0.8;">El primer ecosistema financiero 100% automático propulsado por WIRED. Transparencia, velocidad y seguridad algorítmica.</p>
+            <div style="margin-top: 40px; display: flex; gap: 20px;">
+                <button id="enter-portal" class="btn btn-gold" style="padding: 15px 40px; font-size: 1.1rem;">INGRESAR AL PORTAL</button>
+                <a href="#normativas" class="btn" style="padding: 15px 40px; font-size: 1.1rem; background: rgba(255,255,255,0.1);">VER NORMATIVAS</a>
+            </div>
+        </section>
+
+        <!-- LOS 4 PILARES (BOTS) -->
+        <section class="section-container">
+            <h2 style="text-align: center; margin-bottom: 50px;">LOS 4 PILARES OPERATIVOS</h2>
+            <div class="grid-4">
+                <div class="bot-card">
+                    <div class="bot-icon">💰</div>
+                    <h3>El Cajero</h3>
+                    <p style="font-size: 0.85rem; opacity: 0.7;">Billetera virtual para depósitos, retiros y transferencias instantáneas usando el comando <strong>:id</strong>.</p>
+                </div>
+                <div class="bot-card">
+                    <div class="bot-icon">📈</div>
+                    <h3>El Tesorero</h3>
+                    <p style="font-size: 0.85rem; opacity: 0.7;">Fondo de inversiones. Presta tus créditos al Pozo Central y genera ingresos pasivos de forma segura.</p>
+                </div>
+                <div class="bot-card">
+                    <div class="bot-icon">🤝</div>
+                    <h3>El Prestamista</h3>
+                    <p style="font-size: 0.85rem; opacity: 0.7;">Créditos al instante. Entrega un "Rare" oficial como garantía y recibe tu adelanto sin esperas.</p>
+                </div>
+                <div class="bot-card">
+                    <div class="bot-icon">⚖️</div>
+                    <h3>El Cobrador</h3>
+                    <p style="font-size: 0.85rem; opacity: 0.7;">Gestión de riesgos. Monitorea tu salud financiera y evita embargos automáticos liquidando deudas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EQUIPO DIRECTIVO -->
+        <section class="section-container">
+            <h2 style="text-align: center; margin-bottom: 50px;">EQUIPO DIRECTIVO [BRB]</h2>
+            <div id="team-grid" class="team-grid">
+                <!-- Se llena vía JS -->
+                <div class="team-card">
+                    <div class="team-avatar" style="background-image: url('https://www.habbo.es/habbo-imaging/avatarimage?user=CrIsToBal.90&size=m&head_direction=3&gesture=sml');"></div>
+                    <div class="team-info">
+                        <h4>CrIsToBal.90</h4>
+                        <div class="team-role">CTO | Sistemas WIRED</div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar" style="background-image: url('https://www.habbo.es/habbo-imaging/avatarimage?user=-Yuumii&size=m&head_direction=3&gesture=sml');"></div>
+                    <div class="team-info">
+                        <h4>-Yuumii</h4>
+                        <div class="team-role">CCO | Relaciones VIP</div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar" style="background-image: url('https://www.habbo.es/habbo-imaging/avatarimage?user=.:Milena:.08&size=m&head_direction=3&gesture=sml');"></div>
+                    <div class="team-info">
+                        <h4>.:Milena:.08</h4>
+                        <div class="team-role">COO/CPO | Producto</div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar" style="background-image: url('https://www.habbo.es/habbo-imaging/avatarimage?user=Elairam&size=m&head_direction=3&gesture=sml');"></div>
+                    <div class="team-info">
+                        <h4>Elairam</h4>
+                        <div class="team-role">CAO | Atención Discord</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NORMATIVAS -->
+        <section id="normativas" class="section-container">
+            <div class="normativas-box">
+                <h2 style="color: var(--gold); margin-bottom: 20px;">EL ADN DE BLACKROCK BANCO</h2>
+                <ul style="list-style: none; padding: 0; line-height: 2;">
+                    <li>🛡️ <strong>Cero Azar:</strong> No es un casino. Operaciones basadas en matemáticas públicas.</li>
+                    <li>💎 <strong>Cero Dinero Real:</strong> Solo se opera con créditos y artículos virtuales.</li>
+                    <li>🔐 <strong>Seguridad Total:</strong> Prohibido pedir contraseñas o datos sensibles.</li>
+                    <li>📊 <strong>Tasas Dinámicas:</strong> Intereses variables (0.20% - 3.00%) según liquidez.</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <!-- PORTAL SELECTION (Hidden by default) -->
+    <div id="portal-view" class="portal-container fade-in hidden">
+        <div id="go-client" class="portal-card client-card">
+            <div class="portal-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><path d="M12 2L3 7v10l9 5 9-5V7l-9-5z"/><path d="M12 22V12"/><path d="M21 7l-9 5-9-5"/></svg></div>
+            <h2 class="portal-title">BANCA PRIVADA</h2>
+            <p class="portal-desc">Acceso VIP para clientes e inversores.</p>
+            <button class="btn btn-gold" style="margin-top: 20px;">INGRESAR</button>
+        </div>
+        <div id="go-employee" class="portal-card employee-card">
+            <div class="portal-icon" style="border-color: var(--crimson);"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--crimson)" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
+            <h2 class="portal-title">OPERACIONES</h2>
+            <p class="portal-desc">Gestión de turnos y logística staff.</p>
+            <button class="btn btn-crimson" style="margin-top: 20px;">ACCESO STAFF</button>
+        </div>
+        <div style="width: 100%; text-align: center; margin-top: 20px;">
+            <button id="back-to-landing" style="background: none; border: none; color: #fff; cursor: pointer; text-decoration: underline; opacity: 0.5;">VOLVER A LA INICIO</button>
+        </div>
+    </div>
+
+    <!-- DASHBOARDS -->
+    <div id="app" class="app-container hidden">
+        <header class="header">
+            <div class="logo-section">
+                <div class="logo-text" style="font-family: var(--font-pixel);">
+                    BLACKROCK BANCO <span id="header-subtitle">PORTAL FINANCIERO</span>
+                </div>
+            </div>
+            <div style="display: flex; gap: 20px; align-items: center;">
+                <div class="status-pill"><span class="status-dot status-on"></span> SISTEMA ACTIVO</div>
+                <button id="logout-btn" style="background: none; border: none; color: var(--gold); cursor: pointer; font-size: 0.8rem;">CERRAR SESIÓN</button>
+            </div>
+        </header>
+
+        <main id="employee-dashboard" class="dashboard-grid hidden">
+            <!-- ... contenido anterior ... -->
+        </main>
+        <main id="client-dashboard" class="hidden">
+            <!-- ... contenido anterior ... -->
+        </main>
+    </div>
+
+    <footer style="margin-top: 100px;">
+        &copy; 2026 BLACKROCK BANCO - OPERADO POR BLACKROCK FINANCIAL GROUP
+    </footer>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
